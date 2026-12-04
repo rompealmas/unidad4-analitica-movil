@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.android.legacy.kapt)
 }
 
 android {
@@ -46,4 +47,9 @@ dependencies {
 
     // Corrutinas para ejecución asíncrona en segundo plano
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    // Persistencia local con Room (SQLite)
+    val roomVersion = "2.7.1"
+    implementation("androidx.room:room-runtime:$roomVersion")
+    implementation("androidx.room:room-ktx:$roomVersion")
+    kapt("androidx.room:room-compiler:$roomVersion")
 }

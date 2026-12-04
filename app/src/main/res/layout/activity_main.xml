@@ -15,7 +15,7 @@
         android:textSize="24sp"
         android:textStyle="bold"
         android:textColor="#0F172A"
-        android:layout_marginTop="24dp"
+        android:layout_marginTop="16dp"
         android:layout_marginBottom="8dp" />
 
     <!-- Nombre completo del alumno -->
@@ -25,7 +25,7 @@
         android:text="@string/nombre_alumno"
         android:textSize="16sp"
         android:textColor="#475569"
-        android:layout_marginBottom="24dp" />
+        android:layout_marginBottom="16dp" />
 
     <!-- Contenedor visual del estado del modelo -->
     <LinearLayout
@@ -34,7 +34,7 @@
         android:orientation="vertical"
         android:background="#E2E8F0"
         android:padding="16dp"
-        android:layout_marginBottom="24dp">
+        android:layout_marginBottom="16dp">
 
         <TextView
             android:id="@+id/tvEstadoModelo"
@@ -60,7 +60,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="12dp"
         android:visibility="gone" />
 
     <!-- Resultados de la API REST (Práctica 4.2) -->
@@ -68,9 +68,41 @@
         android:id="@+id/tvResultadosApi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="12dp"
         android:text="Sin datos descargados"
-        android:textSize="16sp"
+        android:textSize="15sp"
         android:textColor="#0F172A" />
+
+    <!-- Nuevos elementos (Práctica 4.3: Room / SQLite) -->
+    <Button
+        android:id="@+id/btnLimpiarHistorial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Limpiar Historial Local" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Historial Almacenado en SQLite (Room):"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="#0F172A" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/tvHistorialLocal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sin registros locales almacenados."
+            android:textSize="14sp"
+            android:textColor="#334155" />
+    </ScrollView>
 
 </LinearLayout>
