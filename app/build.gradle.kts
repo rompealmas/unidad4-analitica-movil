@@ -52,4 +52,6 @@ dependencies {
     implementation("androidx.room:room-runtime:$roomVersion")
     implementation("androidx.room:room-ktx:$roomVersion")
     kapt("androidx.room:room-compiler:$roomVersion")
+    // Librería de visualización de datos en Android
+    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
 }
